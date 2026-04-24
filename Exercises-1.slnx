@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Program-1/Program-1.csproj" />
+  <Project Path="Program-2/Program-2.csproj" />
+  <Project Path="Program-3/Program-3.csproj" />
+  <Project Path="Program-4/Program-4.csproj" />
+  <Project Path="Program-5/Program-5.csproj" />
+  <Project Path="Program-6/Program-6.csproj" />
+  <Project Path="Program-7/Program-7.csproj" />
+  <Project Path="Program-8/Program-8.csproj" />
+  <Project Path="Program-9/Program-9.csproj" />
+  <Project Path="Program-10/Program-10.csproj" />
+</Solution>
